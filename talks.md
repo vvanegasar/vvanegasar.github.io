@@ -58,6 +58,7 @@ Universidad de Medellín public speaking contest and Model United Nations.
 - First place twice (2022 and 2024) and third place (2023) in the Héctor Abad Gómez Speech Contest at Universidad de Medellín. Winning speeches included “Miradas” and “Enseñar”.
 - 4× Best or Outstanding Delegate at Model UN. Outstanding Delegate at the national level; Best Delegate at the regional, municipal and inter-university levels.
 
+- [Speech contest certificate (PDF)](https://vvanegasar.github.io/records/speech-contest-theater-certificate-udem.pdf) (PDF, 270 KB)
 - [Watch the speech “Enseñar” (video)](https://drive.google.com/file/d/1mznAkbU0yTpC-PwNxuhcnBjO0h7PYJ-Y/view)
 - [Watch the national Model UN award (video)](https://drive.google.com/file/d/18s3QHgE0xDc9fU8o31kK04ACDEWNW8Yh/view)
 
