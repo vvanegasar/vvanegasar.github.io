@@ -28,7 +28,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
    - Certificate (PDF, 575 KB): https://vvanegasar.github.io/records/internship-certificate-government-of-antioquia.pdf
    - Letter of recommendation (PDF, 148 KB): https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf
    - More: [Sisbén IV data pipeline](https://vvanegasar.github.io/work/sisben-etl.md)
-6. **Two first places in public speaking** (Public speaking). I won first place twice in inter-university public speaking competitions, with the speeches “Miradas” and “Enseñar”.
+6. **Two first places in public speaking** (Public speaking). I won first place twice (2022 and 2024) in the Héctor Abad Gómez Speech Contest at Universidad de Medellín, with the speeches “Miradas” and “Enseñar”.
    - Watch the speech “Enseñar”: https://drive.google.com/file/d/1mznAkbU0yTpC-PwNxuhcnBjO0h7PYJ-Y/view
    - More: [Talks and youth leadership](https://vvanegasar.github.io/talks.md)
 

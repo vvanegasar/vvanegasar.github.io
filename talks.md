@@ -53,9 +53,9 @@ As an active member of the Global Shapers Community, I took the “Jóvenes, Ide
 
 *Debater and speaker*
 
-Inter-university public speaking competitions and Model United Nations.
+Universidad de Medellín public speaking contest and Model United Nations.
 
-- 2× first place in inter-university public speaking competitions, with the speeches “Miradas” and “Enseñar”.
+- First place twice (2022 and 2024) and third place (2023) in the Héctor Abad Gómez Speech Contest at Universidad de Medellín. Winning speeches included “Miradas” and “Enseñar”.
 - 4× Best or Outstanding Delegate at Model UN. Outstanding Delegate at the national level; Best Delegate at the regional, municipal and inter-university levels.
 
 - [Watch the speech “Enseñar” (video)](https://drive.google.com/file/d/1mznAkbU0yTpC-PwNxuhcnBjO0h7PYJ-Y/view)
