@@ -59,6 +59,7 @@ Universidad de Medellín public speaking contest and Model United Nations.
 - 4× Best or Outstanding Delegate at Model UN. Outstanding Delegate at the national level; Best Delegate at the regional, municipal and inter-university levels.
 
 - [Speech contest certificate (PDF)](https://vvanegasar.github.io/records/speech-contest-theater-certificate-udem.pdf) (PDF, 320 KB)
+- [Watch Universidad de Medellín's interview with the 2024 winner (Instagram, Oct 23, 2024)](https://www.instagram.com/reel/DBe79j8Ib7h/)
 - [Watch the speech “Enseñar” (video)](https://drive.google.com/file/d/1mznAkbU0yTpC-PwNxuhcnBjO0h7PYJ-Y/view)
 - [Watch the national Model UN award (video)](https://drive.google.com/file/d/18s3QHgE0xDc9fU8o31kK04ACDEWNW8Yh/view)
 
