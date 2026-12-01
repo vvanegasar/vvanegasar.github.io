@@ -11,7 +11,7 @@ I’m an economist who builds with AI. In 2026 I built the first Power BI dashbo
 
 I like work I haven’t done before. In my first months there I put an AI voice agent into production, moved the company off a no-code app builder before its deadline, led the launch of an MCP server and took over the technical lead of a product for PEOs. I learn by shipping, and I write down what I learn so the team can use it too.
 
-Before AI, my training ground was the stage: debate, public speaking, theater, Model UN coaching and youth workshops. It still shapes how I lead a team and how I explain technical work to people who don’t write code.
+I have also competed in debate and public speaking, was part of the university’s theater group from 2023 to 2026, coached public-school students for Model UN and led workshops for young people. That helps me explain technical work to people who don’t write code.
 
 > “She is a person of integrity, careful about quality and full of initiative.”
 >
