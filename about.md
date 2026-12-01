@@ -17,6 +17,14 @@ I have also competed in debate and public speaking, was part of the university�
 >
 > Héctor Mauricio Romero Romero, Administrative Department of Planning, Government of Antioquia. He supervised my internship. From his letter of recommendation, November 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf)
 
+> “What I value most about her is her integrity: she does things properly even when no one is checking.”
+>
+> Juan Pablo Keep Buitrago, Government of Antioquia. He was my manager during my internship at the Planning Department. From his letter of recommendation, December 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
+
+> “Her research interest—measuring when an AI agent agrees with a user instead of verifying the facts with the tools it has—is a natural continuation of what she did with us: validate before you trust.”
+>
+> Juan Pablo Keep Buitrago, Government of Antioquia. From the same letter. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
+
 ## Experience
 
 - **Head of AI & Technology**, Sourcy, software for architecture, engineering and insurance firms in the US (Jul 2026 – present). I lead AI and technology projects end to end across six products for architecture and engineering, P&C insurance, HR and payroll, PEO, construction and B2B data, with a team of three developers and reporting to the CEO. I turn what clients ask for into software, automations and AI agents in production.
@@ -37,6 +45,7 @@ I have also competed in debate and public speaking, was part of the university�
 
 - [Diploma: Economista (Economics degree)](https://vvanegasar.github.io/records/diploma-economist-universidad-de-medellin.pdf) (PDF, 747 KB), Universidad de Medellín, 4 Sep 2026. In Spanish. ID number and verification QR redacted.
 - [Letter of recommendation](https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf) (PDF, 148 KB), Héctor Mauricio Romero Romero, Administrative Department of Planning, Government of Antioquia, Nov 2026. From the supervisor of my internship. In English.
+- [Letter of recommendation](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf) (PDF, 712 KB), Juan Pablo Keep Buitrago, Government of Antioquia, Dec 2026. From my manager during the internship. In English.
 - [Internship certificate](https://vvanegasar.github.io/records/internship-certificate-government-of-antioquia.pdf) (PDF, 575 KB), Government of Antioquia, Jun 2026. Internship at the Administrative Department of Planning, Feb – Jun 2026. In Spanish. ID number and other details redacted.
 - [Model UN coach certificate](https://vvanegasar.github.io/records/model-un-coach-certificate-upb.pdf) (PDF, 770 KB), Universidad Pontificia Bolivariana, Sep 2025. Coach for public schools, Apr – Sep 2025. In Spanish. ID and contract numbers redacted.
 - [Central Banking Course: certificate of outstanding performance](https://vvanegasar.github.io/records/central-banking-course-certificate-banrep.pdf) (PDF, 624 KB), Banco de la República, signed by its General Manager, Jun 2025. Central Banking Course, 16 – 20 June 2025, 40 hours, with the seal for outstanding performance. In Spanish.

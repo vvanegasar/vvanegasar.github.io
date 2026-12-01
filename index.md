@@ -26,7 +26,8 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 5. **A dashboard over ~25M records** (Data and economics, Feb – Jun 2026). During my internship I built the first Power BI dashboard of Antioquia’s Planning Department and the Python pipeline behind it, over ~25M records.
    - Code: https://github.com/vvanegasar/sisben-iv-etl-analytics-pipeline
    - Certificate (PDF, 575 KB): https://vvanegasar.github.io/records/internship-certificate-government-of-antioquia.pdf
-   - Letter of recommendation (PDF, 148 KB): https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf
+   - Letter from my supervisor (PDF, 148 KB): https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf
+   - Letter from my manager (PDF, 712 KB): https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf
    - More: [Sisbén IV data pipeline](https://vvanegasar.github.io/work/sisben-etl.md)
 6. **Two first places in public speaking** (Public speaking). I won first place twice (2022 and 2024) in the Héctor Abad Gómez Speech Contest at Universidad de Medellín, with the speeches “Miradas” and “Enseñar”.
    - Watch the speech “Enseñar”: https://drive.google.com/file/d/1mznAkbU0yTpC-PwNxuhcnBjO0h7PYJ-Y/view
