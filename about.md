@@ -13,17 +13,17 @@ I like work I haven’t done before. In my first months there I put an AI voice 
 
 I have also competed in debate and public speaking, was part of the university’s theater group from 2023 to 2026, coached public-school students for Model UN and led workshops for young people. That helps me explain technical work to people who don’t write code.
 
-> “She is a person of integrity, careful about quality and full of initiative.”
+> “Valentina showed us how to bring artificial intelligence into data analysis responsibly, without compromising the quality of the information.”
+>
+> Juan Pablo Keep Buitrago, Government of Antioquia. He was my manager during my internship at the Planning Department. From his letter of recommendation, December 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
+
+> “She always asked what the data actually said before drawing conclusions.”
 >
 > Héctor Mauricio Romero Romero, Administrative Department of Planning, Government of Antioquia. He supervised my internship. From his letter of recommendation, November 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf)
 
 > “What I value most about her is her integrity: she does things properly even when no one is checking.”
 >
-> Juan Pablo Keep Buitrago, Government of Antioquia. He was my manager during my internship at the Planning Department. From his letter of recommendation, December 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
-
-> “Her research interest—measuring when an AI agent agrees with a user instead of verifying the facts with the tools it has—is a natural continuation of what she did with us: validate before you trust.”
->
-> Juan Pablo Keep Buitrago, Government of Antioquia. From the same letter. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
+> Juan Pablo Keep Buitrago, Government of Antioquia. From his letter of recommendation, December 2026. [Read the letter](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf)
 
 ## Experience
 
