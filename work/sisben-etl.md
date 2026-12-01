@@ -44,7 +44,7 @@ Figure 1. From six raw annual snapshots to a dashboard by municipality, with the
 - [My post on LinkedIn (in Spanish)](https://www.linkedin.com/feed/update/urn:li:activity:7478586067563098114/)
 - [Internship certificate, in Spanish](https://vvanegasar.github.io/records/internship-certificate-government-of-antioquia.pdf) (PDF, 575 KB)
 - [My supervisor’s letter of recommendation](https://vvanegasar.github.io/records/recommendation-letter-hector-mauricio-romero.pdf) (PDF, 148 KB)
-- [My manager’s letter of recommendation](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf) (PDF, 712 KB)
+- [My manager’s letter of recommendation](https://vvanegasar.github.io/records/recommendation-letter-juan-pablo-keep.pdf) (PDF, 713 KB)
 
 ## Contact
 
