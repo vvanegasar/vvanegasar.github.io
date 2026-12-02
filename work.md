@@ -24,7 +24,7 @@ What I’ve built, by area. Work at the startup where I lead AI and technology i
 
 | Year | Project | Field | Role | Status |
 | --- | --- | --- | --- | --- |
-| 2026 | [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md) | Research | Author | Validated with simulated agents · Results with real models, Nov 2026 |
+| 2026 | [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md) | Research | Author | Validated with simulated agents · Results with real models and a preregistered follow-up, Nov–Dec 2026 |
 
 ## Contact
 

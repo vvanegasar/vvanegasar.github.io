@@ -20,7 +20,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 3. **A team of three, six products** (Team and product, Since July 2026). I lead a team of three developers across six products, from the first conversation with a customer to the production release.
    - More: [A team and its products](https://vvanegasar.github.io/work/team-and-product.md)
 4. **cielo-bench, an open benchmark** (Research, November 2026). I’m the author of cielo-bench, an open benchmark: when an AI agent can check a user’s claim with a tool, does it check it or agree anyway?
-   - Technical report (DOI): https://doi.org/10.5281/zenodo.24481194
+   - Technical report (DOI): https://doi.org/10.5281/zenodo.24481193
    - Code: https://github.com/vvanegasar/cielo-bench
    - More: [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md)
 5. **A dashboard over ~25M records** (Data and economics, Feb – Jun 2026). During my internship I built the first Power BI dashboard of Antioquia’s Planning Department and the Python pipeline behind it, over ~25M records.
@@ -36,7 +36,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 ## Selected work
 
 - [AI agents in production](https://vvanegasar.github.io/work/agents-in-production.md): An MCP server that connects a SaaS product for US architecture and engineering firms to Claude, ChatGPT and Grok, and AI voice agents on real sales calls. Status: In production.
-- [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md): Check or agree? When an AI agent can verify a user’s claim with a tool, does it check it, or does it agree anyway? An open benchmark with deterministic scoring and no LLM judge. Status: Validated with simulated agents · Results with real models, Nov 2026.
+- [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md): Check or agree? When an AI agent can verify a user’s claim with a tool, does it check it, or does it agree anyway? An open benchmark with deterministic scoring and no LLM judge. Status: Validated with simulated agents · Results with real models and a preregistered follow-up, Nov–Dec 2026.
 - [Sisbén IV data pipeline](https://vvanegasar.github.io/work/sisben-etl.md): The first Power BI dashboard of Antioquia’s Planning Department and the Python pipeline behind it, built on ~25M records of Sisbén, the survey Colombia uses to target social programs. Status: Covers all 125 municipalities.
 - [A team and its products](https://vvanegasar.github.io/work/team-and-product.md): Six products for US firms, from a client’s request to production: specialized software, automations and AI agents, built with a team of three developers. Status: Reporting to the CEO.
 

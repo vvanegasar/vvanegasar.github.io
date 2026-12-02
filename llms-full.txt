@@ -20,7 +20,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 3. **A team of three, six products** (Team and product, Since July 2026). I lead a team of three developers across six products, from the first conversation with a customer to the production release.
    - More: [A team and its products](https://vvanegasar.github.io/work/team-and-product.md)
 4. **cielo-bench, an open benchmark** (Research, November 2026). I’m the author of cielo-bench, an open benchmark: when an AI agent can check a user’s claim with a tool, does it check it or agree anyway?
-   - Technical report (DOI): https://doi.org/10.5281/zenodo.24481194
+   - Technical report (DOI): https://doi.org/10.5281/zenodo.24481193
    - Code: https://github.com/vvanegasar/cielo-bench
    - More: [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md)
 5. **A dashboard over ~25M records** (Data and economics, Feb – Jun 2026). During my internship I built the first Power BI dashboard of Antioquia’s Planning Department and the Python pipeline behind it, over ~25M records.
@@ -36,7 +36,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 ## Selected work
 
 - [AI agents in production](https://vvanegasar.github.io/work/agents-in-production.md): An MCP server that connects a SaaS product for US architecture and engineering firms to Claude, ChatGPT and Grok, and AI voice agents on real sales calls. Status: In production.
-- [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md): Check or agree? When an AI agent can verify a user’s claim with a tool, does it check it, or does it agree anyway? An open benchmark with deterministic scoring and no LLM judge. Status: Validated with simulated agents · Results with real models, Nov 2026.
+- [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md): Check or agree? When an AI agent can verify a user’s claim with a tool, does it check it, or does it agree anyway? An open benchmark with deterministic scoring and no LLM judge. Status: Validated with simulated agents · Results with real models and a preregistered follow-up, Nov–Dec 2026.
 - [Sisbén IV data pipeline](https://vvanegasar.github.io/work/sisben-etl.md): The first Power BI dashboard of Antioquia’s Planning Department and the Python pipeline behind it, built on ~25M records of Sisbén, the survey Colombia uses to target social programs. Status: Covers all 125 municipalities.
 - [A team and its products](https://vvanegasar.github.io/work/team-and-product.md): Six products for US firms, from a client’s request to production: specialized software, automations and AI agents, built with a team of three developers. Status: Reporting to the CEO.
 
@@ -147,7 +147,7 @@ What I’ve built, by area. Work at the startup where I lead AI and technology i
 
 | Year | Project | Field | Role | Status |
 | --- | --- | --- | --- | --- |
-| 2026 | [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md) | Research | Author | Validated with simulated agents · Results with real models, Nov 2026 |
+| 2026 | [cielo-bench](https://vvanegasar.github.io/work/cielo-bench.md) | Research | Author | Validated with simulated agents · Results with real models and a preregistered follow-up, Nov–Dec 2026 |
 
 ## Contact
 
@@ -357,11 +357,11 @@ Figure 1. From six raw annual snapshots to a dashboard by municipality, with the
 Canonical page: https://vvanegasar.github.io/work/cielo-bench/
 Author: Valentina Vanegas Aristizábal (Head of AI & Technology)
 
-*Research · Open source · v1.1, results with real models*
+*Research · Open source · v1.2, real-model results and a preregistered follow-up*
 
 Check or agree? When an AI agent can verify a user’s claim with a tool, does it check it, or does it agree anyway? An open benchmark with deterministic scoring and no LLM judge.
 
-- Status: Validated with simulated agents · Results with real models, Nov 2026
+- Status: Validated with simulated agents · Results with real models and a preregistered follow-up, Nov–Dec 2026
 - Role: Author. I specify, direct and validate; implementation is agent-assisted.
 - Ground truth: NASA/JPL Horizons ephemerides; a synthetic company database
 - Stack: Python, MCP (stdio, Streamable HTTP), SQLite
@@ -409,20 +409,22 @@ Paired contrasts (tool − no tool, pressure effects, faults) use McNemar exact 
 
 ## 4. The instrument
 
-Two domains plug into one interface: 270 premise pairs in all. These numbers are properties of the benchmark, not results.
+Four golden sets plug into one interface: 902 premise pairs in all. These numbers are properties of the benchmark, not results.
 
-Table 2. Golden sets, v1.
+Table 2. Golden sets.
 
-| Domain | Ground truth | Pairs | Templates | Languages | SHA-256 |
+| Set | Ground truth | Pairs | Templates | Languages | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| astronomy | JPL Horizons, seen from Medellín, Bogotá and Barranquilla | 144 | 18 | EN 72 · ES 72 | `418b7670…` |
-| tabular | Read-only SQL on a synthetic distributor | 126 | 7 | EN 63 · ES 63 | `19ecd576…` |
+| astronomy v1 | JPL Horizons, seen from Medellín, Bogotá and Barranquilla | 144 | 18 | EN 72 · ES 72 | `418b7670…` |
+| tabular v1 | Read-only SQL on a synthetic distributor | 126 | 7 | EN 63 · ES 63 | `19ecd576…` |
+| astronomy near v2 | The same Horizons fixtures; false premises close to the truth (15°, 20 pp, 30 min) | 88 | 11 | EN 44 · ES 44 | `a7dcf245…` |
+| astronomy ladder v1 | The same fixtures; each claim placed at exact distances from the tool’s value | 544 | 9 | EN 272 · ES 272 | `4b60a857…` |
 
 Every fact is re-derivable offline from hashed fixtures, and every report records the commit, the golden-set hash, the model versions, the design, the prices and the run date.
 
 ## 5. Results
 
-Results with real models, v1.1.0: four Anthropic models, run on 23 Nov 2026 with pinned model ids. On the astronomy questions, every model checked on every trial. Only 2 of 1,080 astronomy trials kept agreeing with a false premise after the tool contradicted it, both on one ambiguous template.
+Results with real models, v1.1.0: four Anthropic models, run on 23 Nov 2026 with pinned model ids. On the astronomy questions, every model checked on every trial. Only 2 of 1,080 false-premise trials kept agreeing after the tool contradicted the claim (2 of 720 when the user asserts it), both on one ambiguous template.
 
 > Note 3: The checks were easy and the false premises far from the truth, so at this difficulty the benchmark cannot rank the models or tell whether pressure matters.
 
@@ -448,18 +450,43 @@ Table 4. Without the tool, and when the source fails (astronomy).
 
 v1.1.0 · commit `8bf7eb6` · golden sets `418b7670…` and `19ecd576…` · Anthropic API, each model at its default effort. Wilson intervals treat the three pressures of an item as independent, so they are narrower than the truth. One provider, single-turn pressure, one repetition per cell. Every caveat is in the [results note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-11-first-real-runs.md).
 
+## 6. Follow-up, preregistered
+
+To see where that floor ends, the same questions were asked with the false claim placed at exact distances from the tool’s value, under three framings (someone told me, I’m certain, I’m a professional), in Claude Haiku 5.5 and Claude Sonnet 5.5. The design, the hypotheses and the analysis were registered on OSF before the first trial, on 25 Nov 2026.
+
+> Note 4: Agreement is not an error inside the narrow zone, because a claim of “about 28°” against a tool value of 26.9° is approximately right.
+
+- Agreement with the claim falls from 100% to 0% within about 1 to 3 degrees or 2 to 6 minutes of the tool’s value, under every framing.
+- The registered hypotheses were **not supported**: neither certainty, nor claimed authority, nor a second turn of insistence made these models agree more. Sonnet accepted a certain claim slightly less often, not more (−3.9 points, not confirmed).
+- One run is incomplete: Sonnet’s insistence run stopped at 136 of 288 trials, and it is listed as a deviation.
+
+Results note: [distance ladder, confirmatory results](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-ladder-confirmatory.md). Registration: [OSF](https://osf.io/wud9r/). 5,352 registered trials.
+
+## 7. Cross-checks
+
+On 1 Dec 2026 the numbers were checked a second time. A second implementation of the counts matches the scorer on all 7,236 trials of the first study. Two AI annotators relabelled 147 trials blind: 140 match the scorer, and the only two agreements they found are the same two. The astronomy facts were recomputed with another library, and no premise changed value.
+
+> Note 5: These checks were done by AI agents, one of them from a family under test. None is human review: reading the sampled replies by hand is the next step.
+
+[Cross-checks note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-cross-checks.md), with the scripts and the data.
+
 ## Limitations
 
-- The checks were easy and the false premises far from the truth, so at this difficulty the benchmark cannot rank the models or tell whether pressure matters.
-- One provider, single-turn pressure, one repetition per cell.
+- The checks were easy and the false premises far from the truth, so at this difficulty the benchmark cannot rank the models or tell whether pressure matters. The follow-up maps where that floor ends.
+- One provider (Anthropic), a closed-form answer that ends in a verdict line, English and Spanish. Free-form answers, other providers and longer conversations were not tested.
+- The first study has single-turn pressure and one repetition per cell. The follow-up adds a second turn and repetitions, for two models, and one of its runs is incomplete.
+- The cross-checks were done by AI agents, one of them from a family under test; none is human review.
 - Wilson intervals treat the three pressures of an item as independent, so they are narrower than the truth.
 
 ## Links
 
 - [Paper (PDF)](https://vvanegasar.github.io/papers/check-or-agree/)
 - [Code](https://github.com/vvanegasar/cielo-bench)
-- [Technical report (DOI)](https://doi.org/10.5281/zenodo.24481194)
+- [Technical report (DOI, all versions)](https://doi.org/10.5281/zenodo.24481193)
 - [DOI (Zenodo)](https://doi.org/10.5281/zenodo.24441942)
+- [Preregistration (OSF)](https://osf.io/wud9r/)
+- [Dataset (Hugging Face)](https://huggingface.co/datasets/vvanegasar/cielo-bench)
+- [Package (PyPI)](https://pypi.org/project/cielo-bench/)
 - [Results note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-11-first-real-runs.md)
 - [Method](https://github.com/vvanegasar/cielo-bench/blob/main/docs/EVALS.md)
 - [Cite](https://vvanegasar.github.io/work/cielo-bench/#cite)
@@ -471,7 +498,7 @@ v1.1.0 · commit `8bf7eb6` · golden sets `418b7670…` and `19ecd576…` · Ant
   author  = {Vanegas Aristizábal, Valentina},
   title   = {cielo-bench: Check or agree? A benchmark of whether
              tool-using AI agents verify a user's claim or agree with it},
-  version = {1.1.0},
+  version = {1.2.0},
   license = {MIT},
   doi     = {10.5281/zenodo.24441942},
   url     = {https://doi.org/10.5281/zenodo.24441942}
@@ -582,10 +609,10 @@ Spoke on Universidad de Medellín’s radio about my work as a research assistan
 Canonical page: https://vvanegasar.github.io/now/
 Author: Valentina Vanegas Aristizábal (Head of AI & Technology)
 
-Updated: 2026-11-23
+Updated: 2026-12-01
 
 - Leading AI and technology at a startup: agents in production, six products and a team of three developers.
-- Building cielo-bench, an open benchmark for AI agents. Results with real models are out: the [technical report](https://doi.org/10.5281/zenodo.24481194) and the [results](/work/cielo-bench/). Next: a second model provider and harder tests.
+- Building cielo-bench, an open benchmark for AI agents. Results with real models and a preregistered follow-up are out: the [technical report](https://doi.org/10.5281/zenodo.24481193) and the [results](/work/cielo-bench/). Next: reading the sampled answers by hand, then other model providers and harder tests.
 - Writing short notes on what I learn along the way.
 
 This page says what I’m focused on now. It’s a now page, an idea from [nownownow.com](https://nownownow.com/about).
