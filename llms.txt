@@ -15,6 +15,8 @@ This site is the canonical profile of Valentina Vanegas Aristizábal, also known
 - Saber 11 (Colombia’s national exam): top score in her high school, 388/500, national percentile 100 (2021).
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- OpenAlex: https://openalex.org/A5163474287
+- Hugging Face (cielo-bench dataset): https://huggingface.co/vvanegasar
 - Technical report: “Check or Agree? Measuring Whether Tool-Using Agents Keep Agreeing with a False Premise After Checking”, 2026-11-23. https://doi.org/10.5281/zenodo.24481193
 - Software: cielo-bench (https://doi.org/10.5281/zenodo.24441942, https://pypi.org/project/cielo-bench/) and the Sisbén IV data pipeline (https://doi.org/10.5281/zenodo.24442461).
 - Everything in one file: https://vvanegasar.github.io/llms-full.txt

@@ -33,4 +33,7 @@ What I’ve built, by area. Work at the startup where I lead AI and technology i
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/

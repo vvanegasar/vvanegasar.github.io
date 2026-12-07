@@ -47,6 +47,9 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -110,7 +113,7 @@ I have also competed in debate and public speaking, was part of the university�
 
 Originals available on request.
 
-Elsewhere: https://www.linkedin.com/in/vvanegasa · https://github.com/vvanegasar · https://orcid.org/0009-0004-7133-9367 · https://scholar.google.com/citations?user=o3Jx7W4AAAAJ · https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal · https://pypi.org/user/vvanegasar/ · https://huggingface.co/vvanegasar
+Elsewhere: https://www.linkedin.com/in/vvanegasa · https://github.com/vvanegasar · https://orcid.org/0009-0004-7133-9367 · https://scholar.google.com/citations?user=o3Jx7W4AAAAJ · https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal · https://pypi.org/user/vvanegasar/ · https://huggingface.co/vvanegasar · https://openalex.org/A5163474287
 
 ## Contact
 
@@ -119,6 +122,9 @@ Elsewhere: https://www.linkedin.com/in/vvanegasa · https://github.com/vvanegasa
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -158,6 +164,9 @@ What I’ve built, by area. Work at the startup where I lead AI and technology i
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -207,6 +216,9 @@ Most of what I fixed in the voice agents was conversation, not code: turn-taking
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -293,6 +305,9 @@ Figure 3. The four apps and their public store pages.
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -352,6 +367,9 @@ Figure 1. From six raw annual snapshots to a dashboard by municipality, with the
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -521,6 +539,9 @@ Credits: Ephemerides: NASA/JPL Solar System Dynamics, Horizons. The tabular data
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -607,6 +628,9 @@ Spoke on Universidad de Medellín’s radio about my work as a research assistan
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -633,6 +657,9 @@ This page says what I’m focused on now. It’s a now page, an idea from [nowno
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
 
 ---
@@ -653,4 +680,7 @@ I lead AI and technology projects end to end. Write to me about automation and A
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
+- Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal
+- Hugging Face: https://huggingface.co/vvanegasar
+- OpenAlex: https://openalex.org/A5163474287
 - Contact form: https://vvanegasar.github.io/contact/
