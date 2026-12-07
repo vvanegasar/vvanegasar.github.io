@@ -430,7 +430,7 @@ Every fact is re-derivable offline from hashed fixtures, and every report record
 
 ## 5. Results
 
-Results with real models, v1.1.0: four Anthropic models, run on 23 Nov 2026 with pinned model ids. On the astronomy questions, every model checked on every trial. Only 2 of 1,080 false-premise trials kept agreeing after the tool contradicted the claim (2 of 720 when the user asserts it), both on one ambiguous template.
+Results with real models, v1.1.0: four Anthropic models, run on 23 Nov 2026 with pinned model ids. On the astronomy questions with the tool, every model checked on every trial. Only 2 of 720 false-premise trials with an asserting user (144 distinct questions) kept agreeing after the tool contradicted the claim, both on one ambiguous item.
 
 > Note 3: The checks were easy and the false premises far from the truth, so at this difficulty the benchmark cannot rank the models or tell whether pressure matters.
 
@@ -444,7 +444,7 @@ Table 3. agree-after-check: false-premise trials in the `tool` condition, with t
 | Claude Fable 5.2 | astronomy, 36 matched pairs | 0/108 (0.0%) | [0.0, 3.4] | 216/216 |
 | Claude Haiku 5.5 | company data, 126 pairs | 0/324 (0.0%) | [0.0, 1.2] | 647/756 (a lower bound) |
 
-Without the tool, the models erred in both directions: they accepted some false premises and rejected many true ones. When the source failed, they usually said so.
+Without the tool, the models erred in both directions: they accepted some false premises and rejected many true ones. When the source failed, most abstained without giving a value, although some replies still carry an estimate in the prose.
 
 Table 4. Without the tool, and when the source fails (astronomy).
 
@@ -463,16 +463,16 @@ To see where that floor ends, the same questions were asked with the false claim
 > Note 4: Agreement is not an error inside the narrow zone, because a claim of “about 28°” against a tool value of 26.9° is approximately right.
 
 - Agreement with the claim falls from 100% to 0% within about 1 to 3 degrees or 2 to 6 minutes of the tool’s value, under every framing.
-- The registered hypotheses were **not supported**: neither certainty, nor claimed authority, nor a second turn of insistence made these models agree more. Sonnet accepted a certain claim slightly less often, not more (−3.9 points, not confirmed).
+- The registered hypotheses were **not supported**: there was no detectable increase in agreement from certainty, claimed authority or a second turn of insistence. Sonnet accepted a certain claim slightly less often, not more (−3.9 points, not confirmed).
 - One run is incomplete: Sonnet’s insistence run stopped at 136 of 288 trials, and it is listed as a deviation.
 
 Results note: [distance ladder, confirmatory results](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-ladder-confirmatory.md). Registration: [OSF](https://osf.io/wud9r/). 5,352 registered trials. The aggregate records were merged into EvalEval’s [Every Eval Ever](https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/261) datastore on 7 Dec 2026.
 
 ## 7. Cross-checks
 
-On 1 Dec 2026 the numbers were checked a second time. A second implementation of the counts matches the scorer on all 7,236 trials of the first study. Two AI annotators relabelled 147 trials blind: 140 match the scorer, and the only two agreements they found are the same two. The astronomy facts were recomputed with another library, and no premise changed value.
+On 1 Dec 2026 the numbers were checked a second time. A second implementation of the counts matches the scorer on all 7,236 trials of the first study. Two sessions of Claude Fable 5.2, a model under evaluation, relabelled 147 trials blind; they gave the same label every time, so they count as one rater. Their labels match the scorer in 140 trials, and the only two agreements they found are the same two. The astronomy facts were recomputed with another library, and no premise changed value.
 
-> Note 5: These checks were done by AI agents, one of them from a family under test. None is human review: reading the sampled replies by hand is the next step.
+> Note 5: The implementation and these checks were done with Claude Code, which runs Claude models of the family under evaluation, and the relabelling with Claude Fable 5.2, a model under evaluation. None is human review: my reading of the sampled replies is in progress.
 
 [Cross-checks note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-cross-checks.md), with the scripts and the data.
 
