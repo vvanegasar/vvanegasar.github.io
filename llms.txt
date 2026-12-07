@@ -2,7 +2,7 @@
 
 > Valentina Vanegas Aristizábal is an economist and Head of AI & Technology. She leads AI and technology projects end to end: she turns what clients and teams need into software, automations and AI agents that run in production, and she researches how AI behaves with people.
 
-This site is the canonical profile of Valentina Vanegas Aristizábal, also known as Valentina Vanegas. The same person is https://www.linkedin.com/in/vvanegasa, https://github.com/vvanegasar, https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal and ORCID https://orcid.org/0009-0004-7133-9367. Every English page has a Markdown version (append .md, or use the links below), and the Spanish version is under https://vvanegasar.github.io/es/.
+This site is the canonical profile of Valentina Vanegas Aristizábal, also known as Valentina Vanegas. The same person is https://www.linkedin.com/in/vvanegasa, https://github.com/vvanegasar, https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal, ORCID https://orcid.org/0009-0004-7133-9367 and Google Scholar https://scholar.google.com/citations?user=o3Jx7W4AAAAJ. Every English page has a Markdown version (append .md, or use the links below), and the Spanish version is under https://vvanegasar.github.io/es/.
 
 ## Key facts
 
@@ -14,6 +14,7 @@ This site is the canonical profile of Valentina Vanegas Aristizábal, also known
 - Research assistant on ISRD4 (International Self-Report Delinquency Study, about 40 countries), Universidad de Medellín, February 2023 to December 2025: analyzed 1,000 surveys from Medellín in Python, presented the study to school principals and briefed students.
 - Saber 11 (Colombia’s national exam): top score in her high school, 388/500, national percentile 100 (2021).
 - ORCID: https://orcid.org/0009-0004-7133-9367
+- Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
 - Technical report: “Check or Agree? Measuring Whether Tool-Using Agents Keep Agreeing with a False Premise After Checking”, 2026-11-23. https://doi.org/10.5281/zenodo.24481193
 - Software: cielo-bench (https://doi.org/10.5281/zenodo.24441942, https://pypi.org/project/cielo-bench/) and the Sisbén IV data pipeline (https://doi.org/10.5281/zenodo.24442461).
 - Everything in one file: https://vvanegasar.github.io/llms-full.txt

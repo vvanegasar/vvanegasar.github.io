@@ -19,4 +19,5 @@ This page says what I’m focused on now. It’s a now page, an idea from [nowno
 - LinkedIn: https://www.linkedin.com/in/vvanegasa
 - GitHub: https://github.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
+- Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
 - Contact form: https://vvanegasar.github.io/contact/
