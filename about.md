@@ -57,7 +57,7 @@ I have also competed in debate and public speaking, was part of the university�
 
 Originals available on request.
 
-Elsewhere: https://www.linkedin.com/in/vvanegasa · https://github.com/vvanegasar · https://orcid.org/0009-0004-7133-9367 · https://scholar.google.com/citations?user=o3Jx7W4AAAAJ · https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal · https://pypi.org/user/vvanegasar/
+Elsewhere: https://www.linkedin.com/in/vvanegasa · https://github.com/vvanegasar · https://orcid.org/0009-0004-7133-9367 · https://scholar.google.com/citations?user=o3Jx7W4AAAAJ · https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal · https://pypi.org/user/vvanegasar/ · https://huggingface.co/vvanegasar
 
 ## Contact
 

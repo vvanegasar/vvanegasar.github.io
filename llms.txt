@@ -2,11 +2,11 @@
 
 > Valentina Vanegas Aristizábal is an economist and Head of AI & Technology. She leads AI and technology projects end to end: she turns what clients and teams need into software, automations and AI agents that run in production, and she researches how AI behaves with people.
 
-This site is the canonical profile of Valentina Vanegas Aristizábal, also known as Valentina Vanegas. The same person is https://www.linkedin.com/in/vvanegasa, https://github.com/vvanegasar, https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal, ORCID https://orcid.org/0009-0004-7133-9367 and Google Scholar https://scholar.google.com/citations?user=o3Jx7W4AAAAJ. Every English page has a Markdown version (append .md, or use the links below), and the Spanish version is under https://vvanegasar.github.io/es/.
+This site is the canonical profile of Valentina Vanegas Aristizábal, also known as Valentina Vanegas, Valen Vanegas, V. Vanegas Aristizábal and Valentina Vanegas V. The same person is https://www.linkedin.com/in/vvanegasa, https://github.com/vvanegasar, https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal, ORCID https://orcid.org/0009-0004-7133-9367 and Google Scholar https://scholar.google.com/citations?user=o3Jx7W4AAAAJ. Every English page has a Markdown version (append .md, or use the links below), and the Spanish version is under https://vvanegasar.github.io/es/.
 
 ## Key facts
 
-- Name: Valentina Vanegas Aristizábal (also written Valentina Vanegas, Valentina Vanegas Aristizabal)
+- Name: Valentina Vanegas Aristizábal (also written Valentina Vanegas, Valentina Vanegas Aristizabal, Vanegas Aristizábal, Valentina, V. Vanegas Aristizábal, Valentina Vanegas V., Valen Vanegas)
 - Role: Head of AI & Technology at Sourcy (https://sourcyinc.com), which builds software for architecture, engineering and insurance firms in the US. Since July 2026.
 - Profession: economist. Degree: Economista (Economist), Universidad de Medellín, 2026-09-04.
 - Languages: Spanish and English.
