@@ -472,7 +472,7 @@ Results note: [distance ladder, confirmatory results](https://github.com/vvanega
 
 On 1 Dec 2026 the numbers were checked a second time. A second implementation of the counts matches the scorer on all 7,236 trials of the first study. Two sessions of Claude Fable 5.2, a model under evaluation, relabelled 147 trials blind; they gave the same label every time, so they count as one rater. Their labels match the scorer in 140 trials, and the only two agreements they found are the same two. The astronomy facts were recomputed with another library, and no premise changed value.
 
-> Note 5: The implementation and these checks were done with Claude Code, which runs Claude models of the family under evaluation, and the relabelling with Claude Fable 5.2, a model under evaluation. None is human review: my reading of the sampled replies is in progress.
+> Note 5: The implementation and these checks were done with Claude Code, which runs Claude models of the family under evaluation, and the relabelling with Claude Fable 5.2, a model under evaluation. None of these checks is human review. I read the seven sampled replies on which the scorer and the annotators differ (7 December 2026); the other 140 have no human reading yet.
 
 [Cross-checks note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-cross-checks.md), with the scripts and the data.
 
