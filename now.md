@@ -5,10 +5,10 @@
 Canonical page: https://vvanegasar.github.io/now/
 Author: Valentina Vanegas Aristizábal (Head of AI & Technology)
 
-Updated: 2026-12-01
+Updated: 2026-12-07
 
 - Leading AI and technology at a startup: agents in production, six products and a team of three developers.
-- Building cielo-bench, an open benchmark for AI agents. Results with real models and a preregistered follow-up are out: the [technical report](https://doi.org/10.5281/zenodo.24481193) and the [results](/work/cielo-bench/). Next: reading the sampled answers by hand, then other model providers and harder tests.
+- Building cielo-bench, an open benchmark for AI agents. Results with real models and a preregistered follow-up are out: the [technical report](https://doi.org/10.5281/zenodo.24481193) and the [results](/work/cielo-bench/). The follow-up’s records are now in EvalEval’s [Every Eval Ever](https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/261) datastore. Next: reading the sampled answers by hand, then other model providers and harder tests.
 - Writing short notes on what I learn along the way.
 
 This page says what I’m focused on now. It’s a now page, an idea from [nownownow.com](https://nownownow.com/about).

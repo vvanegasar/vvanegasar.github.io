@@ -108,7 +108,7 @@ To see where that floor ends, the same questions were asked with the false claim
 - The registered hypotheses were **not supported**: neither certainty, nor claimed authority, nor a second turn of insistence made these models agree more. Sonnet accepted a certain claim slightly less often, not more (−3.9 points, not confirmed).
 - One run is incomplete: Sonnet’s insistence run stopped at 136 of 288 trials, and it is listed as a deviation.
 
-Results note: [distance ladder, confirmatory results](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-ladder-confirmatory.md). Registration: [OSF](https://osf.io/wud9r/). 5,352 registered trials.
+Results note: [distance ladder, confirmatory results](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-12-ladder-confirmatory.md). Registration: [OSF](https://osf.io/wud9r/). 5,352 registered trials. The aggregate records were merged into EvalEval’s [Every Eval Ever](https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/261) datastore on 7 Dec 2026.
 
 ## 7. Cross-checks
 
@@ -134,6 +134,7 @@ On 1 Dec 2026 the numbers were checked a second time. A second implementation of
 - [DOI (Zenodo)](https://doi.org/10.5281/zenodo.24441942)
 - [Preregistration (OSF)](https://osf.io/wud9r/)
 - [Dataset (Hugging Face)](https://huggingface.co/datasets/vvanegasar/cielo-bench)
+- [Every Eval Ever (EvalEval)](https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/261)
 - [Package (PyPI)](https://pypi.org/project/cielo-bench/)
 - [Results note](https://github.com/vvanegasar/cielo-bench/blob/main/docs/results/2026-11-first-real-runs.md)
 - [Method](https://github.com/vvanegasar/cielo-bench/blob/main/docs/EVALS.md)
