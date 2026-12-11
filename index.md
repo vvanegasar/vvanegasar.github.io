@@ -45,6 +45,7 @@ Economist and Head of AI & Technology. I lead AI and technology projects end to 
 - Email: aristizabal56vane@gmail.com
 - LinkedIn: https://www.linkedin.com/in/vvanegasa
 - GitHub: https://github.com/vvanegasar
+- X: https://x.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
 - Academia.edu: https://udemedellin.academia.edu/ValentinaVanegasAristiz%C3%A1bal

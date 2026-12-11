@@ -13,6 +13,7 @@ This site is the canonical profile of Valentina Vanegas Aristizábal, also known
 - Scholarship: English Access Microscholarship, U.S. Department of State (U.S. Embassy Bogotá): 570 hours of English, 2019–2020, completed with a Certificate of Achievement.
 - Research assistant on ISRD4 (International Self-Report Delinquency Study, about 40 countries), Universidad de Medellín, February 2023 to December 2025: analyzed 1,000 surveys from Medellín in Python, presented the study to school principals and briefed students.
 - Saber 11 (Colombia’s national exam): top score in her high school, 388/500, national percentile 100 (2021).
+- X: https://x.com/vvanegasar
 - ORCID: https://orcid.org/0009-0004-7133-9367
 - Google Scholar: https://scholar.google.com/citations?user=o3Jx7W4AAAAJ
 - OpenAlex: https://openalex.org/A5163474287
